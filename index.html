@@ -1,0 +1,627 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Brew & Bean is an independent neighborhood coffee shop serving small-batch espresso, slow-steeped cold brew, and fresh morning pastries. Good Coffee. Great Moments.">
+  <title>Brew &amp; Bean — Good Coffee. Great Moments.</title>
+
+  <!-- Inline SVG Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%233B2314'/%3E%3Cpath d='M18 24h22v14a11 11 0 0 1-22 0V24Z' fill='%23FAF6F0'/%3E%3Cpath d='M40 27h4a5 5 0 0 1 0 10h-4' fill='none' stroke='%23FAF6F0' stroke-width='3.5' stroke-linecap='round'/%3E%3Cpath d='M25 16c0-2.5 2-3.5 2-6M33 16c0-2.5 2-3.5 2-6' fill='none' stroke='%23C68B59' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E">
+
+  <!-- Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Header & Navigation -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="#home" class="brand" aria-label="Brew & Bean Home">
+        <span class="brand-icon" aria-hidden="true">
+          <svg viewBox="0 0 32 32" width="28" height="28" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M6 12h15v8.5a7.5 7.5 0 0 1-15 0V12Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+            <path d="M21 14h2.5a3.5 3.5 0 0 1 0 7H21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+            <path d="M10.5 7.5c0-1.6 1.4-2.2 1.4-3.8M16 7.5c0-1.6 1.4-2.2 1.4-3.8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+          </svg>
+        </span>
+        <span class="brand-text">Brew &amp; Bean</span>
+      </a>
+
+      <nav class="nav-desktop" aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a href="#home" class="nav-link active">Home</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#menu" class="nav-link">Menu</a></li>
+          <li><a href="#gallery" class="nav-link">Gallery</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <a href="#contact" class="btn btn-primary btn-sm nav-cta">Visit Caf&eacute;</a>
+        <button
+          type="button"
+          class="nav-toggle"
+          id="nav-toggle"
+          aria-expanded="false"
+          aria-controls="mobile-menu"
+          aria-label="Open navigation menu"
+        >
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-menu" id="mobile-menu" hidden>
+      <nav aria-label="Mobile navigation">
+        <ul class="mobile-nav-list">
+          <li><a href="#home" class="mobile-nav-link">Home</a></li>
+          <li><a href="#about" class="mobile-nav-link">About</a></li>
+          <li><a href="#menu" class="mobile-nav-link">Menu</a></li>
+          <li><a href="#gallery" class="mobile-nav-link">Gallery</a></li>
+          <li><a href="#contact" class="mobile-nav-link">Contact</a></li>
+        </ul>
+        <a href="#contact" class="btn btn-primary mobile-cta">Visit Caf&eacute;</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+      <div class="hero-media" aria-hidden="true">
+        <img
+          src="https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?auto=format&fit=crop&w=1600&q=85"
+          alt=""
+          class="hero-bg-img"
+        >
+        <div class="hero-overlay"></div>
+      </div>
+
+      <div class="container hero-content">
+        <span class="eyebrow eyebrow-light">Independent Specialty Caf&eacute; &middot; Portland, OR</span>
+        <h1 class="hero-title">
+          Good Coffee.<br>
+          <span class="hero-title-accent">Great Moments.</span>
+        </h1>
+        <p class="hero-subtitle">
+          Small-batch single-origin espresso, 18-hour cold brews, and warm morning pastries crafted daily in a sunlit neighborhood space.
+        </p>
+        <div class="hero-actions">
+          <a href="#menu" class="btn btn-primary btn-lg">Explore Our Menu</a>
+          <a href="#about" class="btn btn-outline-light btn-lg">Our Story</a>
+        </div>
+
+        <div class="hero-highlights" aria-label="Café highlights">
+          <div class="highlight-item">
+            <span class="highlight-label">Open Daily</span>
+            <span class="highlight-value">From 7:00 AM</span>
+          </div>
+          <div class="highlight-divider" aria-hidden="true"></div>
+          <div class="highlight-item">
+            <span class="highlight-label">Single-Origin</span>
+            <span class="highlight-value">Roasted Weekly</span>
+          </div>
+          <div class="highlight-divider" aria-hidden="true"></div>
+          <div class="highlight-item">
+            <span class="highlight-label">Artisan Bakery</span>
+            <span class="highlight-value">Fresh Every Morning</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section about">
+      <div class="container about-grid">
+        <div class="about-media reveal">
+          <div class="about-image-frame">
+            <img
+              src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=1200&q=80"
+              alt="Barista pouring latte art at Brew & Bean"
+              loading="lazy"
+            >
+          </div>
+          <div class="about-badge">
+            <span class="about-badge-number">100%</span>
+            <span class="about-badge-text">Direct-Trade Arabica Beans</span>
+          </div>
+        </div>
+
+        <div class="about-content reveal">
+          <span class="eyebrow">Our Story</span>
+          <h2 class="section-title">Crafted with warmth, served with care.</h2>
+          <p class="section-lead">
+            Founded in 2019 on Maplewood Avenue, Brew &amp; Bean began with a simple idea: great coffee should feel unhurried, welcoming, and deeply flavorful.
+          </p>
+          <p class="body-text">
+            We partner directly with family-owned farms across Ethiopia, Colombia, and Guatemala, roasting in small batches every week to highlight each harvest&rsquo;s natural sweetness. Whether you&rsquo;re stopping in for a quick morning espresso or settling into a sunlit corner with a warm croissant, every cup is brewed to order.
+          </p>
+
+          <div class="about-pillars">
+            <div class="pillar-card">
+              <h3 class="pillar-title">Small-Batch Roast</h3>
+              <p class="pillar-desc">Roasted weekly for peak aroma and balanced clarity.</p>
+            </div>
+            <div class="pillar-card">
+              <h3 class="pillar-title">Warm Atmosphere</h3>
+              <p class="pillar-desc">Sunlit oak tables, cozy booths, and complimentary Wi-Fi.</p>
+            </div>
+            <div class="pillar-card">
+              <h3 class="pillar-title">Scratch Pastries</h3>
+              <p class="pillar-desc">Flaky viennoiserie and seasonal bakes delivered warm at 7 AM.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section id="menu" class="section menu section-alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">Curated Selection</span>
+          <h2 class="section-title">Our Signature Menu</h2>
+          <p class="section-subtitle">
+            Six house favorites crafted with single-origin espresso, slow-steeped cold brew, and warm bakery staples.
+          </p>
+
+          <div class="menu-filters" role="tablist" aria-label="Filter menu by category">
+            <button type="button" class="filter-btn active" role="tab" aria-selected="true" data-filter="all">All Items</button>
+            <button type="button" class="filter-btn" role="tab" aria-selected="false" data-filter="espresso">Espresso &amp; Filter</button>
+            <button type="button" class="filter-btn" role="tab" aria-selected="false" data-filter="cold">Cold Brew &amp; Iced</button>
+            <button type="button" class="filter-btn" role="tab" aria-selected="false" data-filter="bakery">Bakery</button>
+          </div>
+        </div>
+
+        <div class="menu-grid" id="menu-grid">
+          <!-- Item 1 -->
+          <article class="menu-card reveal" data-category="espresso">
+            <div class="menu-card-media">
+              <img
+                src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80"
+                alt="Signature Honey Oat Latte with rosetta latte art"
+                loading="lazy"
+              >
+              <span class="menu-tag">House Favorite</span>
+            </div>
+            <div class="menu-card-body">
+              <div class="menu-card-header">
+                <h3 class="menu-item-title">Signature Honey Oat Latte</h3>
+                <span class="menu-item-price">$5.25</span>
+              </div>
+              <p class="menu-item-desc">
+                Double-shot house espresso steamed with velvety oat milk and raw Oregon wildflower honey.
+              </p>
+              <span class="menu-item-note">Dairy-Free &middot; Floral &amp; Smooth</span>
+            </div>
+          </article>
+
+          <!-- Item 2 -->
+          <article class="menu-card reveal" data-category="espresso">
+            <div class="menu-card-media">
+              <img
+                src="https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?auto=format&fit=crop&w=900&q=80"
+                alt="Single-Origin Pour Over served in a ceramic cup"
+                loading="lazy"
+              >
+              <span class="menu-tag">Single-Origin</span>
+            </div>
+            <div class="menu-card-body">
+              <div class="menu-card-header">
+                <h3 class="menu-item-title">Ethiopian Pour Over</h3>
+                <span class="menu-item-price">$4.75</span>
+              </div>
+              <p class="menu-item-desc">
+                Hand-brewed Yirgacheffe filter coffee with bright jasmine, bergamot, and toasted almond notes.
+              </p>
+              <span class="menu-item-note">Light Roast &middot; Clean Finish</span>
+            </div>
+          </article>
+
+          <!-- Item 3 -->
+          <article class="menu-card reveal" data-category="espresso">
+            <div class="menu-card-media">
+              <img
+                src="https://images.unsplash.com/photo-1511920170033-f8396924c348?auto=format&fit=crop&w=900&q=80"
+                alt="Velvet Caramel Macchiato in a warm mug"
+                loading="lazy"
+              >
+            </div>
+            <div class="menu-card-body">
+              <div class="menu-card-header">
+                <h3 class="menu-item-title">Velvet Caramel Macchiato</h3>
+                <span class="menu-item-price">$5.50</span>
+              </div>
+              <p class="menu-item-desc">
+                Rich ristretto espresso layered over steamed whole milk, vanilla bean, and house salted caramel.
+              </p>
+              <span class="menu-item-note">Sweet &amp; Creamy &middot; 12 oz</span>
+            </div>
+          </article>
+
+          <!-- Item 4 -->
+          <article class="menu-card reveal" data-category="cold">
+            <div class="menu-card-media">
+              <img
+                src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?auto=format&fit=crop&w=900&q=80"
+                alt="Vanilla Bean Cold Brew over ice with sweet cream"
+                loading="lazy"
+              >
+              <span class="menu-tag">18-Hr Steep</span>
+            </div>
+            <div class="menu-card-body">
+              <div class="menu-card-header">
+                <h3 class="menu-item-title">Vanilla Bean Cold Brew</h3>
+                <span class="menu-item-price">$5.00</span>
+              </div>
+              <p class="menu-item-desc">
+                Slow-steeped Colombian cold brew over crystal ice, finished with Madagascar vanilla sweet cream.
+              </p>
+              <span class="menu-item-note">Low Acidity &middot; Chocolate Notes</span>
+            </div>
+          </article>
+
+          <!-- Item 5 -->
+          <article class="menu-card reveal" data-category="cold">
+            <div class="menu-card-media">
+              <img
+                src="https://images.unsplash.com/photo-1520209268518-aec60b8bb5ca?auto=format&fit=crop&w=900&q=80"
+                alt="Iced Espresso Tonic with citrus peel"
+                loading="lazy"
+              >
+            </div>
+            <div class="menu-card-body">
+              <div class="menu-card-header">
+                <h3 class="menu-item-title">Iced Maple Cortado</h3>
+                <span class="menu-item-price">$4.95</span>
+              </div>
+              <p class="menu-item-desc">
+                Equal parts bold double espresso and chilled silky milk sweetened lightly with pure Vermont maple.
+              </p>
+              <span class="menu-item-note">Bold &amp; Balanced &middot; 8 oz</span>
+            </div>
+          </article>
+
+          <!-- Item 6 -->
+          <article class="menu-card reveal" data-category="bakery">
+            <div class="menu-card-media">
+              <img
+                src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=900&q=80"
+                alt="Golden flaky Cardamom Brown Butter Croissant"
+                loading="lazy"
+              >
+              <span class="menu-tag">Baked Fresh</span>
+            </div>
+            <div class="menu-card-body">
+              <div class="menu-card-header">
+                <h3 class="menu-item-title">Brown Butter Croissant</h3>
+                <span class="menu-item-price">$4.50</span>
+              </div>
+              <p class="menu-item-desc">
+                Flaky, hand-laminated French pastry brushed with spiced cardamom and nutty brown butter glaze.
+              </p>
+              <span class="menu-item-note">Served Warm &middot; Vegetarian</span>
+            </div>
+          </article>
+        </div>
+
+        <p class="menu-footnote">
+          Oat, almond, and soy milk available on request. Prices are illustrative and include local tax.
+        </p>
+      </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="section gallery">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">Inside the Caf&eacute;</span>
+          <h2 class="section-title">Moments at Brew &amp; Bean</h2>
+          <p class="section-subtitle">
+            A glimpse into our morning pours, freshly roasted beans, and sunlit corner tables. Click any photo to view closer.
+          </p>
+        </div>
+
+        <div class="gallery-grid">
+          <button
+            type="button"
+            class="gallery-item gallery-item-featured reveal"
+            data-src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?auto=format&fit=crop&w=1400&q=85"
+            data-caption="Morning espresso bar &mdash; freshly ground single-origin shots pulled to order."
+            aria-label="View photo: Morning espresso bar"
+          >
+            <img
+              src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?auto=format&fit=crop&w=1200&q=80"
+              alt="Warm espresso bar interior with sunlit counter"
+              loading="lazy"
+            >
+            <span class="gallery-overlay">
+              <span class="gallery-caption">Morning Espresso Bar</span>
+            </span>
+          </button>
+
+          <button
+            type="button"
+            class="gallery-item reveal"
+            data-src="https://images.unsplash.com/photo-1447933601403-0c6688de566e?auto=format&fit=crop&w=1400&q=85"
+            data-caption="Small-batch roasted Arabica beans cooling after our weekly roast."
+            aria-label="View photo: Small-batch roasted coffee beans"
+          >
+            <img
+              src="https://images.unsplash.com/photo-1447933601403-0c6688de566e?auto=format&fit=crop&w=900&q=80"
+              alt="Freshly roasted whole coffee beans"
+              loading="lazy"
+            >
+            <span class="gallery-overlay">
+              <span class="gallery-caption">Weekly Small-Batch Roast</span>
+            </span>
+          </button>
+
+          <button
+            type="button"
+            class="gallery-item reveal"
+            data-src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=1400&q=85"
+            data-caption="Silky microfoam latte art poured in warm stoneware."
+            aria-label="View photo: Microfoam latte art"
+          >
+            <img
+              src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80"
+              alt="Latte art in a ceramic cup"
+              loading="lazy"
+            >
+            <span class="gallery-overlay">
+              <span class="gallery-caption">Artisan Latte Art</span>
+            </span>
+          </button>
+
+          <button
+            type="button"
+            class="gallery-item reveal"
+            data-src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=1400&q=85"
+            data-caption="Golden croissants fresh out of the oven at 7:00 AM."
+            aria-label="View photo: Freshly baked croissants"
+          >
+            <img
+              src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=900&q=80"
+              alt="Golden croissants on a wooden tray"
+              loading="lazy"
+            >
+            <span class="gallery-overlay">
+              <span class="gallery-caption">7 AM Bakery Tray</span>
+            </span>
+          </button>
+
+          <button
+            type="button"
+            class="gallery-item reveal"
+            data-src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?auto=format&fit=crop&w=1400&q=85"
+            data-caption="Afternoon cold brew topped with Madagascar vanilla sweet cream."
+            aria-label="View photo: Vanilla cold brew"
+          >
+            <img
+              src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?auto=format&fit=crop&w=900&q=80"
+              alt="Iced coffee with cream swirl"
+              loading="lazy"
+            >
+            <span class="gallery-overlay">
+              <span class="gallery-caption">Afternoon Cold Brew</span>
+            </span>
+          </button>
+
+          <button
+            type="button"
+            class="gallery-item reveal"
+            data-src="https://images.unsplash.com/photo-1520209268518-aec60b8bb5ca?auto=format&fit=crop&w=1400&q=85"
+            data-caption="Shared moments around our handcrafted oak tables."
+            aria-label="View photo: Coffee cups on a cafe table"
+          >
+            <img
+              src="https://images.unsplash.com/photo-1520209268518-aec60b8bb5ca?auto=format&fit=crop&w=900&q=80"
+              alt="Friends sharing lattes at a round wooden cafe table"
+              loading="lazy"
+            >
+            <span class="gallery-overlay">
+              <span class="gallery-caption">Shared Table Moments</span>
+            </span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section contact section-alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">Visit Us</span>
+          <h2 class="section-title">Drop By for a Cup</h2>
+          <p class="section-subtitle">
+            We&rsquo;re tucked on Maplewood Avenue with patio seating, warm lighting, and plenty of room to unwind.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <!-- Hours & Details -->
+          <div class="contact-card contact-info reveal">
+            <h3 class="contact-card-title">Opening Hours &amp; Location</h3>
+
+            <ul class="hours-list">
+              <li>
+                <span class="hours-day">Monday &ndash; Friday</span>
+                <span class="hours-time">7:00 AM &ndash; 7:00 PM</span>
+              </li>
+              <li>
+                <span class="hours-day">Saturday</span>
+                <span class="hours-time">8:00 AM &ndash; 8:00 PM</span>
+              </li>
+              <li>
+                <span class="hours-day">Sunday</span>
+                <span class="hours-time">8:00 AM &ndash; 5:00 PM</span>
+              </li>
+            </ul>
+
+            <div class="contact-details">
+              <div class="detail-row">
+                <span class="detail-label">Address</span>
+                <div class="detail-value-group">
+                  <p class="detail-value" id="cafe-address">248 Maplewood Avenue, Portland, OR 97205</p>
+                  <button type="button" class="copy-btn" id="copy-address-btn">Copy</button>
+                </div>
+              </div>
+
+              <div class="detail-row">
+                <span class="detail-label">Phone</span>
+                <a href="tel:+15035550194" class="detail-link">(503) 555-0194</a>
+              </div>
+
+              <div class="detail-row">
+                <span class="detail-label">Email</span>
+                <a href="mailto:hello@brewandbean.cafe" class="detail-link">hello@brewandbean.cafe</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Contact Form -->
+          <div class="contact-card contact-form-wrap reveal">
+            <h3 class="contact-card-title">Send Us a Note</h3>
+            <p class="form-intro">Questions about private events, coffee beans, or catering? We&rsquo;d love to hear from you.</p>
+
+            <form id="contact-form" class="contact-form" novalidate>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="name">Full Name</label>
+                  <input type="text" id="name" name="name" placeholder="Clara Bennett" required autocomplete="name">
+                  <span class="field-error" id="name-error" aria-live="polite"></span>
+                </div>
+
+                <div class="form-group">
+                  <label for="email">Email Address</label>
+                  <input type="email" id="email" name="email" placeholder="clara@example.com" required autocomplete="email">
+                  <span class="field-error" id="email-error" aria-live="polite"></span>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="topic">Topic</label>
+                <select id="topic" name="topic">
+                  <option value="general">General Inquiry</option>
+                  <option value="beans">Wholesale &amp; Coffee Beans</option>
+                  <option value="catering">Pastry &amp; Event Catering</option>
+                  <option value="feedback">Caf&eacute; Feedback</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="message">Message</label>
+                <textarea id="message" name="message" rows="4" placeholder="Tell us what you have in mind..." required></textarea>
+                <span class="field-error" id="message-error" aria-live="polite"></span>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-full">Send Message</button>
+
+              <div class="form-status" id="form-status" role="status" aria-live="polite" hidden></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="#home" class="brand brand-footer">
+          <span class="brand-icon" aria-hidden="true">
+            <svg viewBox="0 0 32 32" width="26" height="26" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M6 12h15v8.5a7.5 7.5 0 0 1-15 0V12Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+              <path d="M21 14h2.5a3.5 3.5 0 0 1 0 7H21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+              <path d="M10.5 7.5c0-1.6 1.4-2.2 1.4-3.8M16 7.5c0-1.6 1.4-2.2 1.4-3.8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+            </svg>
+          </span>
+          <span class="brand-text">Brew &amp; Bean</span>
+        </a>
+        <p class="footer-tagline">Good Coffee. Great Moments.</p>
+        <p class="footer-address">248 Maplewood Avenue, Portland, OR 97205</p>
+      </div>
+
+      <div class="footer-links-group">
+        <h3 class="footer-heading">Explore</h3>
+        <ul class="footer-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#menu">Menu</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-links-group">
+        <h3 class="footer-heading">Hours</h3>
+        <ul class="footer-hours">
+          <li>Mon &ndash; Fri: 7 AM &ndash; 7 PM</li>
+          <li>Saturday: 8 AM &ndash; 8 PM</li>
+          <li>Sunday: 8 AM &ndash; 5 PM</li>
+        </ul>
+      </div>
+
+      <div class="footer-links-group">
+        <h3 class="footer-heading">Connect</h3>
+        <div class="social-links">
+          <a href="#contact" class="social-link" aria-label="Instagram">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+              <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+              <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+            </svg>
+          </a>
+          <a href="#contact" class="social-link" aria-label="Facebook">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
+            </svg>
+          </a>
+          <a href="mailto:hello@brewandbean.cafe" class="social-link" aria-label="Email Brew & Bean">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+              <polyline points="22,6 12,13 2,6"></polyline>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>&copy; <span id="current-year">2026</span> Brew &amp; Bean. All rights reserved.</p>
+      <a href="#home" class="back-to-top">Back to top &uarr;</a>
+    </div>
+  </footer>
+
+  <!-- Lightbox Modal -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Gallery photo viewer" hidden>
+    <div class="lightbox-backdrop" data-close-lightbox></div>
+    <div class="lightbox-dialog">
+      <button type="button" class="lightbox-close" id="lightbox-close" aria-label="Close photo viewer">&times;</button>
+      <button type="button" class="lightbox-nav lightbox-prev" id="lightbox-prev" aria-label="Previous photo">&#8249;</button>
+      <figure class="lightbox-figure">
+        <img src="" alt="" id="lightbox-img">
+        <figcaption class="lightbox-caption" id="lightbox-caption"></figcaption>
+      </figure>
+      <button type="button" class="lightbox-nav lightbox-next" id="lightbox-next" aria-label="Next photo">&#8250;</button>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
